@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok Bulk Downloader</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="shell">
+<header class="hero">
+<div class="brand-icon">↓</div>
+<p class="eyebrow">BULK VIDEO TOOL</p>
+<h1>TikTok <span>Bulk Downloader</span></h1>
+<p class="sub">Download banyak video TikTok sekaligus.</p>
+</header>
+
+<section class="panel">
+<label for="profileUrl">Link profil TikTok</label>
+<div class="input-row">
+<input id="profileUrl" type="url" placeholder="https://www.tiktok.com/@username">
+<button id="scanBtn" class="primary">Cari Video</button>
+</div>
+<p class="hint">Masukkan link profil TikTok publik.</p>
+<div id="scanMessage" class="message"></div>
+</section>
+
+<section id="results" class="results hidden">
+<div class="results-head">
+<div>
+<p class="eyebrow">HASIL PEMINDAIAN</p>
+<h2 id="accountName">Daftar Video</h2>
+</div>
+<span id="videoCount" class="count"></span>
+</div>
+
+<div class="selection-bar">
+<label class="check-label">
+<input type="checkbox" id="selectAll"> Pilih Semua
+</label>
+<span id="selectedCount">0 dipilih</span>
+</div>
+
+<div id="videoGrid" class="video-grid"></div>
+
+<div class="download-row">
+<div>
+<strong id="downloadSummary">0 video dipilih</strong>
+<p>Hasil download berupa ZIP.</p>
+</div>
+<button id="downloadBtn" class="primary" disabled>
+Download Pilihan
+</button>
+</div>
+</section>
+
+<section id="progressPanel" class="panel hidden">
+<div class="progress-head">
+<strong id="progressTitle">Menyiapkan download...</strong>
+<span id="progressText">0/0</span>
+</div>
+<div class="progress-track">
+<div id="progressFill"></div>
+</div>
+<p id="progressMessage" class="hint"></p>
+<a id="downloadZip" class="primary download-link hidden">Unduh ZIP</a>
+</section>
+
+<footer>
+Gunakan hanya untuk video yang boleh kamu unduh.
+Hormati hak cipta dan privasi pemilik konten.
+</footer>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
